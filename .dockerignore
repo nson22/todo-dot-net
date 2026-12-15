@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/TestResults/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+.vs/
+.vscode/
+.git/
+Dockerfile
+compose.yaml
+README.md

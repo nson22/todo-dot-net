@@ -1,0 +1,18 @@
+services:
+  api:
+    build:
+      context: .
+      target: final
+    image: todo-api
+    container_name: todo-api
+    ports:
+      - "5080:8080"
+    environment:
+      # Development habilita o Swagger em /swagger
+      ASPNETCORE_ENVIRONMENT: Development
+    volumes:
+      - todo-data:/data
+    restart: unless-stopped
+
+volumes:
+  todo-data:

@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+TestResults/
+
+## Banco SQLite local
+*.db
+*.db-shm
+*.db-wal

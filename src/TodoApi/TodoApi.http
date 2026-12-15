@@ -1,0 +1,34 @@
+@baseUrl = http://localhost:5080
+
+### Listar todas as tarefas
+GET {{baseUrl}}/api/todos
+
+### Listar apenas pendentes
+GET {{baseUrl}}/api/todos?completed=false
+
+### Buscar por id
+GET {{baseUrl}}/api/todos/1
+
+### Criar tarefa
+POST {{baseUrl}}/api/todos
+Content-Type: application/json
+
+{
+  "title": "Estudar .NET",
+  "description": "Montar uma API TODO"
+}
+
+### Editar tarefa
+PUT {{baseUrl}}/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Estudar .NET 10",
+  "description": "Montar uma API TODO com EF Core"
+}
+
+### Marcar como concluída
+PATCH {{baseUrl}}/api/todos/1/complete
+
+### Excluir (retorna 409 se a tarefa já estiver concluída)
+DELETE {{baseUrl}}/api/todos/1
